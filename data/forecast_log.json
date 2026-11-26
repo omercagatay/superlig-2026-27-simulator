@@ -1104,10 +1104,10 @@
     "date": "2026-11-27",
     "home": "Alanyaspor",
     "away": "Konyaspor",
-    "home_pct": 44.803398544639,
-    "draw_pct": 27.59547127074,
-    "away_pct": 27.60113018462,
-    "logged_at": "2026-11-12",
+    "home_pct": 45.483240794253,
+    "draw_pct": 27.484892470392,
+    "away_pct": 27.031866735355,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1115,10 +1115,10 @@
     "date": "2026-11-27",
     "home": "Rizespor",
     "away": "Kasımpaşa",
-    "home_pct": 38.459446310039,
-    "draw_pct": 27.166419056499,
-    "away_pct": 34.374134633463,
-    "logged_at": "2026-11-12",
+    "home_pct": 41.674864901921,
+    "draw_pct": 26.981996329403,
+    "away_pct": 31.343138768676,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1126,10 +1126,10 @@
     "date": "2026-11-28",
     "home": "Gaziantep",
     "away": "Amedspor",
-    "home_pct": 27.497158546646,
-    "draw_pct": 26.658973099906,
-    "away_pct": 45.843868353448,
-    "logged_at": "2026-11-12",
+    "home_pct": 30.111957021856,
+    "draw_pct": 27.250417406518,
+    "away_pct": 42.637625571626,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1137,10 +1137,10 @@
     "date": "2026-11-28",
     "home": "Samsunspor",
     "away": "Gençlerbirliği",
-    "home_pct": 46.153184408724,
-    "draw_pct": 27.641482838149,
-    "away_pct": 26.205332753127,
-    "logged_at": "2026-11-12",
+    "home_pct": 44.99965615266,
+    "draw_pct": 27.80723917793,
+    "away_pct": 27.19310466941,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1148,10 +1148,10 @@
     "date": "2026-11-29",
     "home": "Eyüpspor",
     "away": "Başakşehir",
-    "home_pct": 17.462337903849,
-    "draw_pct": 24.00296748552,
-    "away_pct": 58.534694610632,
-    "logged_at": "2026-11-12",
+    "home_pct": 16.334433272,
+    "draw_pct": 23.281715517468,
+    "away_pct": 60.383851210532,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1159,10 +1159,10 @@
     "date": "2026-11-29",
     "home": "Fenerbahçe",
     "away": "Erzurumspor",
-    "home_pct": 81.334429104432,
-    "draw_pct": 12.379308654766,
-    "away_pct": 6.286262240802,
-    "logged_at": "2026-11-12",
+    "home_pct": 81.914675883529,
+    "draw_pct": 12.030087291878,
+    "away_pct": 6.055236824594,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1170,10 +1170,10 @@
     "date": "2026-11-29",
     "home": "Çorum",
     "away": "Kocaelispor",
-    "home_pct": 42.499771511833,
-    "draw_pct": 29.321631265719,
-    "away_pct": 28.178597222448,
-    "logged_at": "2026-11-12",
+    "home_pct": 40.043890249138,
+    "draw_pct": 29.607910244809,
+    "away_pct": 30.348199506052,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1181,10 +1181,10 @@
     "date": "2026-11-30",
     "home": "Beşiktaş",
     "away": "Galatasaray",
-    "home_pct": 28.850359430748,
-    "draw_pct": 27.178953776815,
-    "away_pct": 43.970686792436,
-    "logged_at": "2026-11-12",
+    "home_pct": 29.859083097813,
+    "draw_pct": 27.332015561866,
+    "away_pct": 42.808901340321,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1192,10 +1192,10 @@
     "date": "2026-11-30",
     "home": "Göztepe",
     "away": "Trabzonspor",
-    "home_pct": 28.159988198952,
-    "draw_pct": 27.113327343431,
-    "away_pct": 44.726684457617,
-    "logged_at": "2026-11-12",
+    "home_pct": 29.300481252286,
+    "draw_pct": 27.318679160379,
+    "away_pct": 43.380839587335,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1203,10 +1203,10 @@
     "date": "2026-12-04",
     "home": "Galatasaray",
     "away": "Rizespor",
-    "home_pct": 82.836394302221,
-    "draw_pct": 11.481390353311,
-    "away_pct": 5.682215344468,
-    "logged_at": "2026-11-12",
+    "home_pct": 79.44325226215,
+    "draw_pct": 13.512014949289,
+    "away_pct": 7.044732788561,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1214,10 +1214,10 @@
     "date": "2026-12-05",
     "home": "Amedspor",
     "away": "Alanyaspor",
-    "home_pct": 56.235294775754,
-    "draw_pct": 24.185334806153,
-    "away_pct": 19.579370418093,
-    "logged_at": "2026-11-12",
+    "home_pct": 52.547150141687,
+    "draw_pct": 25.370318988335,
+    "away_pct": 22.082530869978,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1225,10 +1225,10 @@
     "date": "2026-12-05",
     "home": "Başakşehir",
     "away": "Fenerbahçe",
-    "home_pct": 27.171767525073,
-    "draw_pct": 26.932053955797,
-    "away_pct": 45.89617851913,
-    "logged_at": "2026-11-12",
+    "home_pct": 29.168147285566,
+    "draw_pct": 27.288574135207,
+    "away_pct": 43.543278579226,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1236,10 +1236,10 @@
     "date": "2026-12-05",
     "home": "Konyaspor",
     "away": "Gaziantep",
-    "home_pct": 51.313936440264,
-    "draw_pct": 26.269178245414,
-    "away_pct": 22.416885314322,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.968093586308,
+    "draw_pct": 26.360546139964,
+    "away_pct": 22.671360273728,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1247,10 +1247,10 @@
     "date": "2026-12-06",
     "home": "Beşiktaş",
     "away": "Samsunspor",
-    "home_pct": 69.929377011306,
-    "draw_pct": 18.723380215988,
-    "away_pct": 11.347242772706,
-    "logged_at": "2026-11-12",
+    "home_pct": 71.464119864081,
+    "draw_pct": 17.901517379966,
+    "away_pct": 10.634362755953,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1258,10 +1258,10 @@
     "date": "2026-12-06",
     "home": "Erzurumspor",
     "away": "Kocaelispor",
-    "home_pct": 33.202117443041,
-    "draw_pct": 29.998285300219,
-    "away_pct": 36.79959725674,
-    "logged_at": "2026-11-12",
+    "home_pct": 31.09241152441,
+    "draw_pct": 29.829513350494,
+    "away_pct": 39.078075125096,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1269,10 +1269,10 @@
     "date": "2026-12-06",
     "home": "Gençlerbirliği",
     "away": "Eyüpspor",
-    "home_pct": 54.671550360277,
-    "draw_pct": 25.219961912054,
-    "away_pct": 20.108487727668,
-    "logged_at": "2026-11-12",
+    "home_pct": 55.895086991187,
+    "draw_pct": 24.796881366688,
+    "away_pct": 19.308031642126,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1280,10 +1280,10 @@
     "date": "2026-12-06",
     "home": "Trabzonspor",
     "away": "Çorum",
-    "home_pct": 68.135850521955,
-    "draw_pct": 19.643692860365,
-    "away_pct": 12.22045661768,
-    "logged_at": "2026-11-12",
+    "home_pct": 69.823423324328,
+    "draw_pct": 18.763262761403,
+    "away_pct": 11.413313914269,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1291,10 +1291,10 @@
     "date": "2026-12-07",
     "home": "Kasımpaşa",
     "away": "Göztepe",
-    "home_pct": 42.463287487355,
-    "draw_pct": 27.164523737137,
-    "away_pct": 30.372188775507,
-    "logged_at": "2026-11-12",
+    "home_pct": 41.697434097787,
+    "draw_pct": 27.251502030976,
+    "away_pct": 31.051063871236,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1302,10 +1302,10 @@
     "date": "2026-12-11",
     "home": "Çorum",
     "away": "Amedspor",
-    "home_pct": 38.141190665524,
-    "draw_pct": 28.076132118703,
-    "away_pct": 33.782677215773,
-    "logged_at": "2026-11-12",
+    "home_pct": 40.532534840177,
+    "draw_pct": 27.935213233447,
+    "away_pct": 31.532251926376,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1313,10 +1313,10 @@
     "date": "2026-12-12",
     "home": "Alanyaspor",
     "away": "Samsunspor",
-    "home_pct": 44.584884377276,
-    "draw_pct": 27.418764963585,
-    "away_pct": 27.996350659139,
-    "logged_at": "2026-11-12",
+    "home_pct": 44.073480747147,
+    "draw_pct": 27.502081796022,
+    "away_pct": 28.424437456831,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1324,10 +1324,10 @@
     "date": "2026-12-12",
     "home": "Erzurumspor",
     "away": "Kasımpaşa",
-    "home_pct": 30.619804774054,
-    "draw_pct": 27.516525375197,
-    "away_pct": 41.863669850749,
-    "logged_at": "2026-11-12",
+    "home_pct": 28.812475137725,
+    "draw_pct": 27.223983957,
+    "away_pct": 43.963540905276,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1335,10 +1335,10 @@
     "date": "2026-12-12",
     "home": "Eyüpspor",
     "away": "Galatasaray",
-    "home_pct": 6.26992594285,
-    "draw_pct": 12.261255193797,
-    "away_pct": 81.468818863353,
-    "logged_at": "2026-11-12",
+    "home_pct": 6.1772640294,
+    "draw_pct": 12.120817583481,
+    "away_pct": 81.701918387118,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1346,10 +1346,10 @@
     "date": "2026-12-13",
     "home": "Fenerbahçe",
     "away": "Trabzonspor",
-    "home_pct": 51.243588009214,
-    "draw_pct": 25.450742350225,
-    "away_pct": 23.305669640561,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.39687176356,
+    "draw_pct": 25.630838767732,
+    "away_pct": 23.972289468708,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1357,10 +1357,10 @@
     "date": "2026-12-13",
     "home": "Göztepe",
     "away": "Konyaspor",
-    "home_pct": 57.468539383538,
-    "draw_pct": 24.361783826618,
-    "away_pct": 18.169676789844,
-    "logged_at": "2026-11-12",
+    "home_pct": 60.461170504652,
+    "draw_pct": 23.22416047729,
+    "away_pct": 16.314669018058,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1368,10 +1368,10 @@
     "date": "2026-12-13",
     "home": "Kocaelispor",
     "away": "Gençlerbirliği",
-    "home_pct": 52.155723071488,
-    "draw_pct": 27.358615433298,
-    "away_pct": 20.485661495214,
-    "logged_at": "2026-11-12",
+    "home_pct": 51.906106641707,
+    "draw_pct": 27.435985828719,
+    "away_pct": 20.657907529574,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1379,10 +1379,10 @@
     "date": "2026-12-13",
     "home": "Rizespor",
     "away": "Başakşehir",
-    "home_pct": 31.090837499782,
-    "draw_pct": 27.732793409987,
-    "away_pct": 41.176369090231,
-    "logged_at": "2026-11-12",
+    "home_pct": 33.32667088529,
+    "draw_pct": 27.877233599804,
+    "away_pct": 38.796095514906,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1390,10 +1390,10 @@
     "date": "2026-12-14",
     "home": "Gaziantep",
     "away": "Beşiktaş",
-    "home_pct": 17.376433006708,
-    "draw_pct": 23.347276484599,
-    "away_pct": 59.276290508694,
-    "logged_at": "2026-11-12",
+    "home_pct": 15.876446073919,
+    "draw_pct": 22.400620830967,
+    "away_pct": 61.722933095114,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1401,10 +1401,10 @@
     "date": "2026-12-18",
     "home": "Amedspor",
     "away": "Göztepe",
-    "home_pct": 42.614939226596,
-    "draw_pct": 27.675699921465,
-    "away_pct": 29.709360851938,
-    "logged_at": "2026-11-12",
+    "home_pct": 37.209551223329,
+    "draw_pct": 28.125039021062,
+    "away_pct": 34.665409755609,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1412,10 +1412,10 @@
     "date": "2026-12-18",
     "home": "Kasımpaşa",
     "away": "Fenerbahçe",
-    "home_pct": 20.498451866448,
-    "draw_pct": 24.385006947773,
-    "away_pct": 55.116541185779,
-    "logged_at": "2026-11-12",
+    "home_pct": 21.520664888224,
+    "draw_pct": 24.744709953831,
+    "away_pct": 53.734625157945,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1423,10 +1423,10 @@
     "date": "2026-12-19",
     "home": "Başakşehir",
     "away": "Erzurumspor",
-    "home_pct": 64.410308920909,
-    "draw_pct": 21.676705904662,
-    "away_pct": 13.912985174429,
-    "logged_at": "2026-11-12",
+    "home_pct": 67.530745277388,
+    "draw_pct": 20.100795780833,
+    "away_pct": 12.368458941779,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1434,10 +1434,10 @@
     "date": "2026-12-19",
     "home": "Galatasaray",
     "away": "Alanyaspor",
-    "home_pct": 85.881825193954,
-    "draw_pct": 9.588359681418,
-    "away_pct": 4.529815124628,
-    "logged_at": "2026-11-12",
+    "home_pct": 86.524167417092,
+    "draw_pct": 9.183497508557,
+    "away_pct": 4.292335074351,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1445,10 +1445,10 @@
     "date": "2026-12-19",
     "home": "Konyaspor",
     "away": "Eyüpspor",
-    "home_pct": 56.163346377031,
-    "draw_pct": 24.946663963866,
-    "away_pct": 18.889989659103,
-    "logged_at": "2026-11-12",
+    "home_pct": 54.819022484559,
+    "draw_pct": 25.405654396625,
+    "away_pct": 19.775323118816,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1456,10 +1456,10 @@
     "date": "2026-12-20",
     "home": "Beşiktaş",
     "away": "Rizespor",
-    "home_pct": 66.565129891681,
-    "draw_pct": 20.45989431956,
-    "away_pct": 12.974975788759,
-    "logged_at": "2026-11-12",
+    "home_pct": 63.927445021625,
+    "draw_pct": 21.750823208041,
+    "away_pct": 14.321731770334,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1467,10 +1467,10 @@
     "date": "2026-12-20",
     "home": "Gençlerbirliği",
     "away": "Çorum",
-    "home_pct": 35.333580080877,
-    "draw_pct": 28.402651888887,
-    "away_pct": 36.263768030236,
-    "logged_at": "2026-11-12",
+    "home_pct": 37.810708025952,
+    "draw_pct": 28.377106602456,
+    "away_pct": 33.812185371592,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1478,10 +1478,10 @@
     "date": "2026-12-20",
     "home": "Samsunspor",
     "away": "Gaziantep",
-    "home_pct": 50.790304965149,
-    "draw_pct": 26.352708193596,
-    "away_pct": 22.856986841255,
-    "logged_at": "2026-11-12",
+    "home_pct": 51.655229267017,
+    "draw_pct": 26.133875268345,
+    "away_pct": 22.210895464638,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1489,10 +1489,10 @@
     "date": "2026-12-21",
     "home": "Trabzonspor",
     "away": "Kocaelispor",
-    "home_pct": 67.06148932016,
-    "draw_pct": 20.473495435994,
-    "away_pct": 12.465015243847,
-    "logged_at": "2026-11-12",
+    "home_pct": 66.31190878069,
+    "draw_pct": 20.861304826829,
+    "away_pct": 12.826786392481,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1500,10 +1500,10 @@
     "date": "2027-01-17",
     "home": "Alanyaspor",
     "away": "Başakşehir",
-    "home_pct": 27.412465312414,
-    "draw_pct": 27.270940911752,
-    "away_pct": 45.316593775833,
-    "logged_at": "2026-11-12",
+    "home_pct": 25.555958786661,
+    "draw_pct": 26.803218943376,
+    "away_pct": 47.640822269963,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1511,10 +1511,10 @@
     "date": "2027-01-17",
     "home": "Erzurumspor",
     "away": "Trabzonspor",
-    "home_pct": 16.11328256951,
-    "draw_pct": 23.078807863771,
-    "away_pct": 60.807909566719,
-    "logged_at": "2026-11-12",
+    "home_pct": 15.153969156374,
+    "draw_pct": 22.4343278123,
+    "away_pct": 62.411703031327,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1522,10 +1522,10 @@
     "date": "2027-01-17",
     "home": "Eyüpspor",
     "away": "Samsunspor",
-    "home_pct": 31.99885462372,
-    "draw_pct": 28.434810911731,
-    "away_pct": 39.566334464549,
-    "logged_at": "2026-11-12",
+    "home_pct": 32.050676519407,
+    "draw_pct": 28.4397088454,
+    "away_pct": 39.509614635194,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1533,10 +1533,10 @@
     "date": "2027-01-17",
     "home": "Fenerbahçe",
     "away": "Amedspor",
-    "home_pct": 68.760976387983,
-    "draw_pct": 19.340364427206,
-    "away_pct": 11.898659184812,
-    "logged_at": "2026-11-12",
+    "home_pct": 71.837159351962,
+    "draw_pct": 17.72345601206,
+    "away_pct": 10.439384635977,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1544,10 +1544,10 @@
     "date": "2027-01-17",
     "home": "Gaziantep",
     "away": "Galatasaray",
-    "home_pct": 8.792584229001,
-    "draw_pct": 15.704510405101,
-    "away_pct": 75.502905365898,
-    "logged_at": "2026-11-12",
+    "home_pct": 8.306812681876,
+    "draw_pct": 15.065952038585,
+    "away_pct": 76.627235279539,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1555,10 +1555,10 @@
     "date": "2027-01-17",
     "home": "Göztepe",
     "away": "Beşiktaş",
-    "home_pct": 32.054710914424,
-    "draw_pct": 27.786012977368,
-    "away_pct": 40.159276108208,
-    "logged_at": "2026-11-12",
+    "home_pct": 32.153620366241,
+    "draw_pct": 27.792607707935,
+    "away_pct": 40.053771925824,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1566,10 +1566,10 @@
     "date": "2027-01-17",
     "home": "Kocaelispor",
     "away": "Kasımpaşa",
-    "home_pct": 37.998077087074,
-    "draw_pct": 29.31815621829,
-    "away_pct": 32.683766694637,
-    "logged_at": "2026-11-12",
+    "home_pct": 38.116197929528,
+    "draw_pct": 29.311053136377,
+    "away_pct": 32.572748934094,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1577,10 +1577,10 @@
     "date": "2027-01-17",
     "home": "Rizespor",
     "away": "Gençlerbirliği",
-    "home_pct": 51.868083200961,
-    "draw_pct": 26.045448241185,
-    "away_pct": 22.086468557854,
-    "logged_at": "2026-11-12",
+    "home_pct": 55.042133634502,
+    "draw_pct": 25.120692380516,
+    "away_pct": 19.837173984982,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1588,10 +1588,10 @@
     "date": "2027-01-17",
     "home": "Çorum",
     "away": "Konyaspor",
-    "home_pct": 50.746361568149,
-    "draw_pct": 26.340546838931,
-    "away_pct": 22.91309159292,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.463487423622,
+    "draw_pct": 26.417591858582,
+    "away_pct": 23.118920717796,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1599,10 +1599,10 @@
     "date": "2027-01-24",
     "home": "Alanyaspor",
     "away": "Gaziantep",
-    "home_pct": 51.914872936049,
-    "draw_pct": 25.753728867618,
-    "away_pct": 22.331398196333,
-    "logged_at": "2026-11-12",
+    "home_pct": 52.263897451803,
+    "draw_pct": 25.660731139824,
+    "away_pct": 22.075371408373,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1610,10 +1610,10 @@
     "date": "2027-01-24",
     "home": "Erzurumspor",
     "away": "Amedspor",
-    "home_pct": 29.366530775151,
-    "draw_pct": 27.902643642887,
-    "away_pct": 42.730825581963,
-    "logged_at": "2026-11-12",
+    "home_pct": 31.693987532229,
+    "draw_pct": 28.21732495151,
+    "away_pct": 40.088687516261,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1621,10 +1621,10 @@
     "date": "2027-01-24",
     "home": "Eyüpspor",
     "away": "Beşiktaş",
-    "home_pct": 13.433907846787,
-    "draw_pct": 20.877269969805,
-    "away_pct": 65.688822183408,
-    "logged_at": "2026-11-12",
+    "home_pct": 12.684569756762,
+    "draw_pct": 20.10018102311,
+    "away_pct": 67.215249220129,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1632,10 +1632,10 @@
     "date": "2027-01-24",
     "home": "Fenerbahçe",
     "away": "Gençlerbirliği",
-    "home_pct": 82.248106866972,
-    "draw_pct": 11.852138556476,
-    "away_pct": 5.899754576552,
-    "logged_at": "2026-11-12",
+    "home_pct": 80.680902511123,
+    "draw_pct": 12.795564557866,
+    "away_pct": 6.523532931011,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1643,10 +1643,10 @@
     "date": "2027-01-24",
     "home": "Göztepe",
     "away": "Samsunspor",
-    "home_pct": 57.502088419876,
-    "draw_pct": 24.012298145107,
-    "away_pct": 18.485613435017,
-    "logged_at": "2026-11-12",
+    "home_pct": 59.259997705068,
+    "draw_pct": 23.351575389172,
+    "away_pct": 17.38842690576,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1654,10 +1654,10 @@
     "date": "2027-01-24",
     "home": "Kocaelispor",
     "away": "Başakşehir",
-    "home_pct": 31.994208280736,
-    "draw_pct": 29.799830616312,
-    "away_pct": 38.205961102952,
-    "logged_at": "2026-11-12",
+    "home_pct": 31.205139451608,
+    "draw_pct": 29.761914507039,
+    "away_pct": 39.032946041353,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1665,10 +1665,10 @@
     "date": "2027-01-24",
     "home": "Rizespor",
     "away": "Konyaspor",
-    "home_pct": 49.312053254958,
-    "draw_pct": 26.523776064511,
-    "away_pct": 24.164170680532,
-    "logged_at": "2026-11-12",
+    "home_pct": 55.035479446847,
+    "draw_pct": 24.879382191338,
+    "away_pct": 20.085138361815,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1676,10 +1676,10 @@
     "date": "2027-01-24",
     "home": "Trabzonspor",
     "away": "Kasımpaşa",
-    "home_pct": 64.392425743237,
-    "draw_pct": 21.23770317837,
-    "away_pct": 14.369871078393,
-    "logged_at": "2026-11-12",
+    "home_pct": 63.845320695808,
+    "draw_pct": 21.461183929938,
+    "away_pct": 14.693495374254,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1687,10 +1687,10 @@
     "date": "2027-01-24",
     "home": "Çorum",
     "away": "Galatasaray",
-    "home_pct": 14.530279542383,
-    "draw_pct": 22.072823628607,
-    "away_pct": 63.39689682901,
-    "logged_at": "2026-11-12",
+    "home_pct": 13.647194579387,
+    "draw_pct": 21.230420676007,
+    "away_pct": 65.122384744606,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1698,10 +1698,10 @@
     "date": "2027-01-31",
     "home": "Amedspor",
     "away": "Kocaelispor",
-    "home_pct": 47.980028935157,
-    "draw_pct": 28.254920726547,
-    "away_pct": 23.765050338296,
-    "logged_at": "2026-11-12",
+    "home_pct": 42.801556599642,
+    "draw_pct": 29.277805223791,
+    "away_pct": 27.920638176567,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1709,10 +1709,10 @@
     "date": "2027-01-31",
     "home": "Başakşehir",
     "away": "Trabzonspor",
-    "home_pct": 33.698152948004,
-    "draw_pct": 27.723213636465,
-    "away_pct": 38.57863341553,
-    "logged_at": "2026-11-12",
+    "home_pct": 35.06558943812,
+    "draw_pct": 27.823936517974,
+    "away_pct": 37.110474043906,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1720,10 +1720,10 @@
     "date": "2027-01-31",
     "home": "Beşiktaş",
     "away": "Alanyaspor",
-    "home_pct": 70.158789937901,
-    "draw_pct": 18.596820446582,
-    "away_pct": 11.244389615517,
-    "logged_at": "2026-11-12",
+    "home_pct": 72.145674456818,
+    "draw_pct": 17.530841977629,
+    "away_pct": 10.323483565553,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1731,10 +1731,10 @@
     "date": "2027-01-31",
     "home": "Galatasaray",
     "away": "Erzurumspor",
-    "home_pct": 86.962415876558,
-    "draw_pct": 8.942681863919,
-    "away_pct": 4.094902259524,
-    "logged_at": "2026-11-12",
+    "home_pct": 88.179273290446,
+    "draw_pct": 8.162742986121,
+    "away_pct": 3.657983723433,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1742,10 +1742,10 @@
     "date": "2027-01-31",
     "home": "Gaziantep",
     "away": "Eyüpspor",
-    "home_pct": 49.770163350849,
-    "draw_pct": 26.485349275187,
-    "away_pct": 23.744487373965,
-    "logged_at": "2026-11-12",
+    "home_pct": 48.82041151884,
+    "draw_pct": 26.720273080311,
+    "away_pct": 24.459315400849,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1753,10 +1753,10 @@
     "date": "2027-01-31",
     "home": "Gençlerbirliği",
     "away": "Göztepe",
-    "home_pct": 30.218176083176,
-    "draw_pct": 28.068119628884,
-    "away_pct": 41.71370428794,
-    "logged_at": "2026-11-12",
+    "home_pct": 29.829220242015,
+    "draw_pct": 28.010030271502,
+    "away_pct": 42.160749486483,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1764,10 +1764,10 @@
     "date": "2027-01-31",
     "home": "Kasımpaşa",
     "away": "Çorum",
-    "home_pct": 48.445272791235,
-    "draw_pct": 26.156597466281,
-    "away_pct": 25.398129742484,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.738869340928,
+    "draw_pct": 25.617467468744,
+    "away_pct": 23.643663190329,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1775,10 +1775,10 @@
     "date": "2027-01-31",
     "home": "Konyaspor",
     "away": "Fenerbahçe",
-    "home_pct": 13.886000576221,
-    "draw_pct": 21.450694940222,
-    "away_pct": 64.663304483557,
-    "logged_at": "2026-11-12",
+    "home_pct": 13.60164225617,
+    "draw_pct": 21.170810971701,
+    "away_pct": 65.227546772129,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1786,10 +1786,10 @@
     "date": "2027-01-31",
     "home": "Samsunspor",
     "away": "Rizespor",
-    "home_pct": 40.558423640925,
-    "draw_pct": 27.679836748703,
-    "away_pct": 31.761739610372,
-    "logged_at": "2026-11-12",
+    "home_pct": 36.574791694243,
+    "draw_pct": 27.670753249164,
+    "away_pct": 35.754455056593,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1797,10 +1797,10 @@
     "date": "2027-02-07",
     "home": "Alanyaspor",
     "away": "Eyüpspor",
-    "home_pct": 56.576204517639,
-    "draw_pct": 24.538723752208,
-    "away_pct": 18.885071730153,
-    "logged_at": "2026-11-12",
+    "home_pct": 55.978435880813,
+    "draw_pct": 24.743010202128,
+    "away_pct": 19.278553917059,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1808,10 +1808,10 @@
     "date": "2027-02-07",
     "home": "Erzurumspor",
     "away": "Gençlerbirliği",
-    "home_pct": 43.540101825214,
-    "draw_pct": 28.148747389848,
-    "away_pct": 28.311150784938,
-    "logged_at": "2026-11-12",
+    "home_pct": 41.072845848711,
+    "draw_pct": 28.458246564454,
+    "away_pct": 30.468907586836,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1819,10 +1819,10 @@
     "date": "2027-02-07",
     "home": "Fenerbahçe",
     "away": "Samsunspor",
-    "home_pct": 79.884353723776,
-    "draw_pct": 13.181721497252,
-    "away_pct": 6.933924778972,
-    "logged_at": "2026-11-12",
+    "home_pct": 79.308800902234,
+    "draw_pct": 13.520572126147,
+    "away_pct": 7.170626971619,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1830,10 +1830,10 @@
     "date": "2027-02-07",
     "home": "Göztepe",
     "away": "Galatasaray",
-    "home_pct": 18.720579693553,
-    "draw_pct": 24.539875733787,
-    "away_pct": 56.73954457266,
-    "logged_at": "2026-11-12",
+    "home_pct": 19.61342884368,
+    "draw_pct": 24.943101749451,
+    "away_pct": 55.443469406868,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1841,10 +1841,10 @@
     "date": "2027-02-07",
     "home": "Kasımpaşa",
     "away": "Başakşehir",
-    "home_pct": 36.64562238348,
-    "draw_pct": 27.613361754034,
-    "away_pct": 35.741015862486,
-    "logged_at": "2026-11-12",
+    "home_pct": 35.752715256779,
+    "draw_pct": 27.640942957413,
+    "away_pct": 36.606341785808,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1852,10 +1852,10 @@
     "date": "2027-02-07",
     "home": "Kocaelispor",
     "away": "Konyaspor",
-    "home_pct": 50.332733840985,
-    "draw_pct": 27.66659391136,
-    "away_pct": 22.000672247655,
-    "logged_at": "2026-11-12",
+    "home_pct": 52.731515210464,
+    "draw_pct": 26.914079969991,
+    "away_pct": 20.354404819545,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1863,10 +1863,10 @@
     "date": "2027-02-07",
     "home": "Rizespor",
     "away": "Gaziantep",
-    "home_pct": 56.354767472882,
-    "draw_pct": 24.223143551141,
-    "away_pct": 19.422088975977,
-    "logged_at": "2026-11-12",
+    "home_pct": 61.701492383666,
+    "draw_pct": 22.249596963606,
+    "away_pct": 16.048910652728,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1874,10 +1874,10 @@
     "date": "2027-02-07",
     "home": "Trabzonspor",
     "away": "Amedspor",
-    "home_pct": 63.047004429873,
-    "draw_pct": 22.086359904519,
-    "away_pct": 14.866635665608,
-    "logged_at": "2026-11-12",
+    "home_pct": 67.172969453987,
+    "draw_pct": 20.137297458997,
+    "away_pct": 12.689733087016,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1885,10 +1885,10 @@
     "date": "2027-02-07",
     "home": "Çorum",
     "away": "Beşiktaş",
-    "home_pct": 26.274534317104,
-    "draw_pct": 26.934717209621,
-    "away_pct": 46.790748473275,
-    "logged_at": "2026-11-12",
+    "home_pct": 23.930369979898,
+    "draw_pct": 26.337684530088,
+    "away_pct": 49.731945490014,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1896,10 +1896,10 @@
     "date": "2027-02-14",
     "home": "Alanyaspor",
     "away": "Rizespor",
-    "home_pct": 41.718749275333,
-    "draw_pct": 27.309910980523,
-    "away_pct": 30.971339744144,
-    "logged_at": "2026-11-12",
+    "home_pct": 37.271720857663,
+    "draw_pct": 27.406051800259,
+    "away_pct": 35.322227342078,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1907,10 +1907,10 @@
     "date": "2027-02-14",
     "home": "Amedspor",
     "away": "Kasımpaşa",
-    "home_pct": 44.344323239645,
-    "draw_pct": 26.945472197401,
-    "away_pct": 28.710204562954,
-    "logged_at": "2026-11-12",
+    "home_pct": 39.734739885179,
+    "draw_pct": 27.453169501271,
+    "away_pct": 32.812090613551,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1918,10 +1918,10 @@
     "date": "2027-02-14",
     "home": "Beşiktaş",
     "away": "Fenerbahçe",
-    "home_pct": 33.10295063083,
-    "draw_pct": 27.297004487243,
-    "away_pct": 39.600044881926,
-    "logged_at": "2026-11-12",
+    "home_pct": 35.015745484052,
+    "draw_pct": 27.359651240837,
+    "away_pct": 37.624603275111,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1929,10 +1929,10 @@
     "date": "2027-02-14",
     "home": "Eyüpspor",
     "away": "Çorum",
-    "home_pct": 26.034686965322,
-    "draw_pct": 26.727101183017,
-    "away_pct": 47.238211851661,
-    "logged_at": "2026-11-12",
+    "home_pct": 27.288383302423,
+    "draw_pct": 27.091589263182,
+    "away_pct": 45.620027434395,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1940,10 +1940,10 @@
     "date": "2027-02-14",
     "home": "Galatasaray",
     "away": "Başakşehir",
-    "home_pct": 68.647254473915,
-    "draw_pct": 19.467110824092,
-    "away_pct": 11.885634701993,
-    "logged_at": "2026-11-12",
+    "home_pct": 67.187171634689,
+    "draw_pct": 20.221657524567,
+    "away_pct": 12.591170840744,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1951,10 +1951,10 @@
     "date": "2027-02-14",
     "home": "Gaziantep",
     "away": "Göztepe",
-    "home_pct": 26.868319550564,
-    "draw_pct": 26.747743920134,
-    "away_pct": 46.383936529302,
-    "logged_at": "2026-11-12",
+    "home_pct": 24.87914929003,
+    "draw_pct": 26.140817151896,
+    "away_pct": 48.980033558074,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1962,10 +1962,10 @@
     "date": "2027-02-14",
     "home": "Gençlerbirliği",
     "away": "Trabzonspor",
-    "home_pct": 17.075268461,
-    "draw_pct": 23.527921560172,
-    "away_pct": 59.396809978829,
-    "logged_at": "2026-11-12",
+    "home_pct": 17.67466633108,
+    "draw_pct": 23.882544503624,
+    "away_pct": 58.442789165296,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1973,10 +1973,10 @@
     "date": "2027-02-14",
     "home": "Konyaspor",
     "away": "Erzurumspor",
-    "home_pct": 45.51160139721,
-    "draw_pct": 27.81562446034,
-    "away_pct": 26.67277414245,
-    "logged_at": "2026-11-12",
+    "home_pct": 45.622755429106,
+    "draw_pct": 27.797186825255,
+    "away_pct": 26.580057745638,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1984,10 +1984,10 @@
     "date": "2027-02-14",
     "home": "Samsunspor",
     "away": "Kocaelispor",
-    "home_pct": 34.888088552089,
-    "draw_pct": 29.639640008583,
-    "away_pct": 35.472271439328,
-    "logged_at": "2026-11-12",
+    "home_pct": 33.993483625035,
+    "draw_pct": 29.576691125567,
+    "away_pct": 36.429825249397,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -1995,10 +1995,10 @@
     "date": "2027-02-21",
     "home": "Başakşehir",
     "away": "Amedspor",
-    "home_pct": 50.739966046726,
-    "draw_pct": 26.313148105217,
-    "away_pct": 22.946885848057,
-    "logged_at": "2026-11-12",
+    "home_pct": 56.433589045741,
+    "draw_pct": 24.765205868506,
+    "away_pct": 18.801205085753,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2006,10 +2006,10 @@
     "date": "2027-02-21",
     "home": "Erzurumspor",
     "away": "Beşiktaş",
-    "home_pct": 19.164994219792,
-    "draw_pct": 25.009958145508,
-    "away_pct": 55.825047634699,
-    "logged_at": "2026-11-12",
+    "home_pct": 17.281286706994,
+    "draw_pct": 24.043696521225,
+    "away_pct": 58.675016771781,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2017,10 +2017,10 @@
     "date": "2027-02-21",
     "home": "Fenerbahçe",
     "away": "Gaziantep",
-    "home_pct": 85.783932968249,
-    "draw_pct": 9.628706926409,
-    "away_pct": 4.587360105342,
-    "logged_at": "2026-11-12",
+    "home_pct": 85.960024365956,
+    "draw_pct": 9.51835267335,
+    "away_pct": 4.521622960694,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2028,10 +2028,10 @@
     "date": "2027-02-21",
     "home": "Göztepe",
     "away": "Alanyaspor",
-    "home_pct": 57.590708543235,
-    "draw_pct": 23.92004335741,
-    "away_pct": 18.489248099356,
-    "logged_at": "2026-11-12",
+    "home_pct": 59.835948524169,
+    "draw_pct": 23.087607697818,
+    "away_pct": 17.076443778013,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2039,10 +2039,10 @@
     "date": "2027-02-21",
     "home": "Kasımpaşa",
     "away": "Gençlerbirliği",
-    "home_pct": 58.216245289142,
-    "draw_pct": 23.823606279327,
-    "away_pct": 17.960148431532,
-    "logged_at": "2026-11-12",
+    "home_pct": 57.861427694557,
+    "draw_pct": 23.948889407311,
+    "away_pct": 18.189682898132,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2050,10 +2050,10 @@
     "date": "2027-02-21",
     "home": "Kocaelispor",
     "away": "Galatasaray",
-    "home_pct": 15.074412513926,
-    "draw_pct": 23.205519271945,
-    "away_pct": 61.720068214129,
-    "logged_at": "2026-11-12",
+    "home_pct": 15.426429284761,
+    "draw_pct": 23.529139213808,
+    "away_pct": 61.044431501431,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2061,10 +2061,10 @@
     "date": "2027-02-21",
     "home": "Rizespor",
     "away": "Eyüpspor",
-    "home_pct": 61.459533971452,
-    "draw_pct": 22.476706488435,
-    "away_pct": 16.063759540113,
-    "logged_at": "2026-11-12",
+    "home_pct": 65.998570079532,
+    "draw_pct": 20.513096761881,
+    "away_pct": 13.488333158587,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2072,10 +2072,10 @@
     "date": "2027-02-21",
     "home": "Trabzonspor",
     "away": "Konyaspor",
-    "home_pct": 75.366635241977,
-    "draw_pct": 15.787772291732,
-    "away_pct": 8.845592466291,
-    "logged_at": "2026-11-12",
+    "home_pct": 76.796417722562,
+    "draw_pct": 14.973825249436,
+    "away_pct": 8.229757028002,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2083,10 +2083,10 @@
     "date": "2027-02-21",
     "home": "Çorum",
     "away": "Samsunspor",
-    "home_pct": 50.659957301376,
-    "draw_pct": 26.010353429072,
-    "away_pct": 23.329689269552,
-    "logged_at": "2026-11-12",
+    "home_pct": 49.093581400896,
+    "draw_pct": 26.432325835051,
+    "away_pct": 24.474092764054,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2094,10 +2094,10 @@
     "date": "2027-02-28",
     "home": "Alanyaspor",
     "away": "Çorum",
-    "home_pct": 38.088139609178,
-    "draw_pct": 27.73619306391,
-    "away_pct": 34.175667326912,
-    "logged_at": "2026-11-12",
+    "home_pct": 38.973813229486,
+    "draw_pct": 27.723666566155,
+    "away_pct": 33.302520204359,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2105,10 +2105,10 @@
     "date": "2027-02-28",
     "home": "Beşiktaş",
     "away": "Amedspor",
-    "home_pct": 57.86622059977,
-    "draw_pct": 24.033294011125,
-    "away_pct": 18.100485389105,
-    "logged_at": "2026-11-12",
+    "home_pct": 63.182100296919,
+    "draw_pct": 22.102215333763,
+    "away_pct": 14.715684369319,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2116,10 +2116,10 @@
     "date": "2027-02-28",
     "home": "Eyüpspor",
     "away": "Fenerbahçe",
-    "home_pct": 8.08335030923,
-    "draw_pct": 14.785795479585,
-    "away_pct": 77.130854211185,
-    "logged_at": "2026-11-12",
+    "home_pct": 8.367784431224,
+    "draw_pct": 15.167694247289,
+    "away_pct": 76.464521321487,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2127,10 +2127,10 @@
     "date": "2027-02-28",
     "home": "Galatasaray",
     "away": "Trabzonspor",
-    "home_pct": 57.755911735169,
-    "draw_pct": 24.007612873567,
-    "away_pct": 18.236475391264,
-    "logged_at": "2026-11-12",
+    "home_pct": 57.811623488272,
+    "draw_pct": 23.989886104386,
+    "away_pct": 18.198490407342,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2138,10 +2138,10 @@
     "date": "2027-02-28",
     "home": "Gaziantep",
     "away": "Kocaelispor",
-    "home_pct": 30.230650172954,
-    "draw_pct": 29.108574912187,
-    "away_pct": 40.660774914859,
-    "logged_at": "2026-11-12",
+    "home_pct": 28.629806064077,
+    "draw_pct": 28.796653460532,
+    "away_pct": 42.573540475391,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2149,10 +2149,10 @@
     "date": "2027-02-28",
     "home": "Gençlerbirliği",
     "away": "Başakşehir",
-    "home_pct": 25.443861919579,
-    "draw_pct": 27.472266174845,
-    "away_pct": 47.083871905575,
-    "logged_at": "2026-11-12",
+    "home_pct": 24.955185759598,
+    "draw_pct": 27.348136630761,
+    "away_pct": 47.696677609642,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2160,10 +2160,10 @@
     "date": "2027-02-28",
     "home": "Konyaspor",
     "away": "Kasımpaşa",
-    "home_pct": 33.85864737497,
-    "draw_pct": 27.645654142659,
-    "away_pct": 38.495698482372,
-    "logged_at": "2026-11-12",
+    "home_pct": 32.076412285331,
+    "draw_pct": 27.443925705586,
+    "away_pct": 40.479662009082,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2171,10 +2171,10 @@
     "date": "2027-02-28",
     "home": "Rizespor",
     "away": "Göztepe",
-    "home_pct": 36.520691458025,
-    "draw_pct": 27.810330195141,
-    "away_pct": 35.668978346835,
-    "logged_at": "2026-11-12",
+    "home_pct": 39.004832184547,
+    "draw_pct": 27.747419644382,
+    "away_pct": 33.247748171071,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2182,10 +2182,10 @@
     "date": "2027-02-28",
     "home": "Samsunspor",
     "away": "Erzurumspor",
-    "home_pct": 45.100710959396,
-    "draw_pct": 27.713528852359,
-    "away_pct": 27.185760188245,
-    "logged_at": "2026-11-12",
+    "home_pct": 46.390205219745,
+    "draw_pct": 27.516378373623,
+    "away_pct": 26.093416406632,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2193,10 +2193,10 @@
     "date": "2027-03-07",
     "home": "Amedspor",
     "away": "Gençlerbirliği",
-    "home_pct": 58.588417258495,
-    "draw_pct": 24.064023867033,
-    "away_pct": 17.347558874472,
-    "logged_at": "2026-11-12",
+    "home_pct": 53.212468472353,
+    "draw_pct": 25.870205573099,
+    "away_pct": 20.917325954548,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2204,10 +2204,10 @@
     "date": "2027-03-07",
     "home": "Başakşehir",
     "away": "Konyaspor",
-    "home_pct": 63.114038819905,
-    "draw_pct": 22.305463262543,
-    "away_pct": 14.580497917552,
-    "logged_at": "2026-11-12",
+    "home_pct": 66.189711262252,
+    "draw_pct": 20.773892060523,
+    "away_pct": 13.036396677224,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2215,10 +2215,10 @@
     "date": "2027-03-07",
     "home": "Erzurumspor",
     "away": "Alanyaspor",
-    "home_pct": 41.219408975623,
-    "draw_pct": 27.863571739333,
-    "away_pct": 30.917019285044,
-    "logged_at": "2026-11-12",
+    "home_pct": 40.429345495519,
+    "draw_pct": 27.957165288931,
+    "away_pct": 31.61348921555,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2226,10 +2226,10 @@
     "date": "2027-03-07",
     "home": "Fenerbahçe",
     "away": "Rizespor",
-    "home_pct": 76.934722485076,
-    "draw_pct": 14.900997401032,
-    "away_pct": 8.164280113893,
-    "logged_at": "2026-11-12",
+    "home_pct": 72.537262043956,
+    "draw_pct": 17.341198526107,
+    "away_pct": 10.121539429937,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2237,10 +2237,10 @@
     "date": "2027-03-07",
     "home": "Göztepe",
     "away": "Eyüpspor",
-    "home_pct": 69.705735344789,
-    "draw_pct": 18.796209162541,
-    "away_pct": 11.49805549267,
-    "logged_at": "2026-11-12",
+    "home_pct": 71.368331454461,
+    "draw_pct": 17.905964738336,
+    "away_pct": 10.725703807203,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2248,10 +2248,10 @@
     "date": "2027-03-07",
     "home": "Kasımpaşa",
     "away": "Galatasaray",
-    "home_pct": 17.323876551881,
-    "draw_pct": 23.312862968167,
-    "away_pct": 59.363260479951,
-    "logged_at": "2026-11-12",
+    "home_pct": 17.649404836455,
+    "draw_pct": 23.478350780723,
+    "away_pct": 58.872244382823,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2259,10 +2259,10 @@
     "date": "2027-03-07",
     "home": "Kocaelispor",
     "away": "Beşiktaş",
-    "home_pct": 26.038835316506,
-    "draw_pct": 28.775157244376,
-    "away_pct": 45.186007439118,
-    "logged_at": "2026-11-12",
+    "home_pct": 25.559902136014,
+    "draw_pct": 28.67247744764,
+    "away_pct": 45.767620416345,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2270,10 +2270,10 @@
     "date": "2027-03-07",
     "home": "Trabzonspor",
     "away": "Samsunspor",
-    "home_pct": 75.443192739533,
-    "draw_pct": 15.672904450598,
-    "away_pct": 8.883902809869,
-    "logged_at": "2026-11-12",
+    "home_pct": 75.696543184106,
+    "draw_pct": 15.529941599958,
+    "away_pct": 8.773515215936,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2281,10 +2281,10 @@
     "date": "2027-03-07",
     "home": "Çorum",
     "away": "Gaziantep",
-    "home_pct": 57.778883644879,
-    "draw_pct": 23.88353475328,
-    "away_pct": 18.337581601841,
-    "logged_at": "2026-11-12",
+    "home_pct": 57.139298469646,
+    "draw_pct": 24.1117395937,
+    "away_pct": 18.748961936654,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2292,10 +2292,10 @@
     "date": "2027-03-14",
     "home": "Alanyaspor",
     "away": "Fenerbahçe",
-    "home_pct": 14.076765889904,
-    "draw_pct": 21.227425359291,
-    "away_pct": 64.695808750805,
-    "logged_at": "2026-11-12",
+    "home_pct": 14.144422063869,
+    "draw_pct": 21.277047957378,
+    "away_pct": 64.578529978753,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2303,10 +2303,10 @@
     "date": "2027-03-14",
     "home": "Beşiktaş",
     "away": "Trabzonspor",
-    "home_pct": 40.225337000991,
-    "draw_pct": 27.397752546906,
-    "away_pct": 32.376910452103,
-    "logged_at": "2026-11-12",
+    "home_pct": 41.401683355629,
+    "draw_pct": 27.326176290839,
+    "away_pct": 31.272140353532,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2314,10 +2314,10 @@
     "date": "2027-03-14",
     "home": "Eyüpspor",
     "away": "Erzurumspor",
-    "home_pct": 33.476711957408,
-    "draw_pct": 28.301571342463,
-    "away_pct": 38.221716700129,
-    "logged_at": "2026-11-12",
+    "home_pct": 34.722717348636,
+    "draw_pct": 28.409181916645,
+    "away_pct": 36.868100734718,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2325,10 +2325,10 @@
     "date": "2027-03-14",
     "home": "Galatasaray",
     "away": "Gençlerbirliği",
-    "home_pct": 87.922792819705,
-    "draw_pct": 8.344230635803,
-    "away_pct": 3.732976544491,
-    "logged_at": "2026-11-12",
+    "home_pct": 87.268138188348,
+    "draw_pct": 8.764725837814,
+    "away_pct": 3.967135973837,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2336,10 +2336,10 @@
     "date": "2027-03-14",
     "home": "Gaziantep",
     "away": "Başakşehir",
-    "home_pct": 22.121125209396,
-    "draw_pct": 25.865467067626,
-    "away_pct": 52.013407722978,
-    "logged_at": "2026-11-12",
+    "home_pct": 20.204354024294,
+    "draw_pct": 25.03625713996,
+    "away_pct": 54.759388835745,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2347,10 +2347,10 @@
     "date": "2027-03-14",
     "home": "Göztepe",
     "away": "Kocaelispor",
-    "home_pct": 48.698912418052,
-    "draw_pct": 28.102871040976,
-    "away_pct": 23.198216540971,
-    "logged_at": "2026-11-12",
+    "home_pct": 49.416970016759,
+    "draw_pct": 27.922311408862,
+    "away_pct": 22.660718574379,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2358,10 +2358,10 @@
     "date": "2027-03-14",
     "home": "Konyaspor",
     "away": "Amedspor",
-    "home_pct": 32.353655173771,
-    "draw_pct": 27.997899814965,
-    "away_pct": 39.648445011264,
-    "logged_at": "2026-11-12",
+    "home_pct": 34.857421905875,
+    "draw_pct": 28.226429180969,
+    "away_pct": 36.916148913155,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2369,10 +2369,10 @@
     "date": "2027-03-14",
     "home": "Rizespor",
     "away": "Çorum",
-    "home_pct": 42.16758162593,
-    "draw_pct": 27.467331430194,
-    "away_pct": 30.365086943876,
-    "logged_at": "2026-11-12",
+    "home_pct": 47.818592977282,
+    "draw_pct": 26.563260863447,
+    "away_pct": 25.61814615927,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2380,10 +2380,10 @@
     "date": "2027-03-14",
     "home": "Samsunspor",
     "away": "Kasımpaşa",
-    "home_pct": 33.693036485894,
-    "draw_pct": 27.290923474178,
-    "away_pct": 39.016040039928,
-    "logged_at": "2026-11-12",
+    "home_pct": 32.966053143814,
+    "draw_pct": 27.201168958821,
+    "away_pct": 39.832777897365,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2391,10 +2391,10 @@
     "date": "2027-03-21",
     "home": "Amedspor",
     "away": "Samsunspor",
-    "home_pct": 56.346203230725,
-    "draw_pct": 24.196225706553,
-    "away_pct": 19.457571062722,
-    "logged_at": "2026-11-12",
+    "home_pct": 51.993532273449,
+    "draw_pct": 25.623434225806,
+    "away_pct": 22.383033500745,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2402,10 +2402,10 @@
     "date": "2027-03-21",
     "home": "Başakşehir",
     "away": "Beşiktaş",
-    "home_pct": 37.807900509854,
-    "draw_pct": 28.060627655491,
-    "away_pct": 34.131471834655,
-    "logged_at": "2026-11-12",
+    "home_pct": 38.06034348135,
+    "draw_pct": 28.053080417318,
+    "away_pct": 33.886576101332,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2413,10 +2413,10 @@
     "date": "2027-03-21",
     "home": "Erzurumspor",
     "away": "Gaziantep",
-    "home_pct": 48.122835994287,
-    "draw_pct": 26.783561075825,
-    "away_pct": 25.093602929888,
-    "logged_at": "2026-11-12",
+    "home_pct": 47.656262385299,
+    "draw_pct": 26.89204385571,
+    "away_pct": 25.451693758991,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2424,10 +2424,10 @@
     "date": "2027-03-21",
     "home": "Fenerbahçe",
     "away": "Galatasaray",
-    "home_pct": 38.830719710876,
-    "draw_pct": 27.263520673367,
-    "away_pct": 33.905759615757,
-    "logged_at": "2026-11-12",
+    "home_pct": 37.960631870722,
+    "draw_pct": 27.29260526969,
+    "away_pct": 34.746762859589,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2435,10 +2435,10 @@
     "date": "2027-03-21",
     "home": "Gençlerbirliği",
     "away": "Konyaspor",
-    "home_pct": 42.558507129576,
-    "draw_pct": 28.249877427883,
-    "away_pct": 29.19161544254,
-    "logged_at": "2026-11-12",
+    "home_pct": 44.977530449327,
+    "draw_pct": 27.844672642697,
+    "away_pct": 27.177796907976,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2446,10 +2446,10 @@
     "date": "2027-03-21",
     "home": "Kasımpaşa",
     "away": "Eyüpspor",
-    "home_pct": 67.94642894104,
-    "draw_pct": 19.438651577127,
-    "away_pct": 12.614919481833,
-    "logged_at": "2026-11-12",
+    "home_pct": 68.756343936257,
+    "draw_pct": 19.054099203034,
+    "away_pct": 12.189556860709,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2457,10 +2457,10 @@
     "date": "2027-03-21",
     "home": "Kocaelispor",
     "away": "Alanyaspor",
-    "home_pct": 50.398217837216,
-    "draw_pct": 27.282772901883,
-    "away_pct": 22.319009260901,
-    "logged_at": "2026-11-12",
+    "home_pct": 52.018500357796,
+    "draw_pct": 26.787478389103,
+    "away_pct": 21.194021253101,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2468,10 +2468,10 @@
     "date": "2027-03-21",
     "home": "Trabzonspor",
     "away": "Rizespor",
-    "home_pct": 71.626122957271,
-    "draw_pct": 17.798368913882,
-    "away_pct": 10.575508128847,
-    "logged_at": "2026-11-12",
+    "home_pct": 67.748090616945,
+    "draw_pct": 19.833959890631,
+    "away_pct": 12.417949492423,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2479,10 +2479,10 @@
     "date": "2027-03-21",
     "home": "Çorum",
     "away": "Göztepe",
-    "home_pct": 37.57070836414,
-    "draw_pct": 28.114678288317,
-    "away_pct": 34.314613347542,
-    "logged_at": "2026-11-12",
+    "home_pct": 34.708491613148,
+    "draw_pct": 28.112177462219,
+    "away_pct": 37.179330924633,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2490,10 +2490,10 @@
     "date": "2027-04-04",
     "home": "Alanyaspor",
     "away": "Gençlerbirliği",
-    "home_pct": 47.411074058843,
-    "draw_pct": 27.153734356944,
-    "away_pct": 25.435191584213,
-    "logged_at": "2026-11-12",
+    "home_pct": 45.757331347556,
+    "draw_pct": 27.425320821686,
+    "away_pct": 26.817347830758,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2501,10 +2501,10 @@
     "date": "2027-04-04",
     "home": "Beşiktaş",
     "away": "Kasımpaşa",
-    "home_pct": 59.443363418692,
-    "draw_pct": 23.198965506814,
-    "away_pct": 17.357671074494,
-    "logged_at": "2026-11-12",
+    "home_pct": 60.09768023882,
+    "draw_pct": 22.973148811856,
+    "away_pct": 16.929170949324,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2512,10 +2512,10 @@
     "date": "2027-04-04",
     "home": "Eyüpspor",
     "away": "Amedspor",
-    "home_pct": 21.928715610261,
-    "draw_pct": 25.142168724289,
-    "away_pct": 52.92911566545,
-    "logged_at": "2026-11-12",
+    "home_pct": 25.081178800404,
+    "draw_pct": 26.413840613909,
+    "away_pct": 48.504980585686,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2523,10 +2523,10 @@
     "date": "2027-04-04",
     "home": "Galatasaray",
     "away": "Konyaspor",
-    "home_pct": 85.928883895778,
-    "draw_pct": 9.589556153448,
-    "away_pct": 4.481559950774,
-    "logged_at": "2026-11-12",
+    "home_pct": 87.127100121533,
+    "draw_pct": 8.829153017111,
+    "away_pct": 4.043746861356,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2534,10 +2534,10 @@
     "date": "2027-04-04",
     "home": "Gaziantep",
     "away": "Trabzonspor",
-    "home_pct": 14.583336881819,
-    "draw_pct": 21.090411285393,
-    "away_pct": 64.326251832788,
-    "logged_at": "2026-11-12",
+    "home_pct": 13.927247170728,
+    "draw_pct": 20.579448938238,
+    "away_pct": 65.493303891035,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2545,10 +2545,10 @@
     "date": "2027-04-04",
     "home": "Göztepe",
     "away": "Fenerbahçe",
-    "home_pct": 22.033996811969,
-    "draw_pct": 25.547915084205,
-    "away_pct": 52.418088103826,
-    "logged_at": "2026-11-12",
+    "home_pct": 23.720422084124,
+    "draw_pct": 26.052637243444,
+    "away_pct": 50.226940672432,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2556,10 +2556,10 @@
     "date": "2027-04-04",
     "home": "Rizespor",
     "away": "Kocaelispor",
-    "home_pct": 41.085946621861,
-    "draw_pct": 29.25661986122,
-    "away_pct": 29.657433516919,
-    "logged_at": "2026-11-12",
+    "home_pct": 44.494678676936,
+    "draw_pct": 28.785564316478,
+    "away_pct": 26.719757006586,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2567,10 +2567,10 @@
     "date": "2027-04-04",
     "home": "Samsunspor",
     "away": "Başakşehir",
-    "home_pct": 26.509871033865,
-    "draw_pct": 27.360070021573,
-    "away_pct": 46.130058944562,
-    "logged_at": "2026-11-12",
+    "home_pct": 25.071747277579,
+    "draw_pct": 26.95243243014,
+    "away_pct": 47.975820292282,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2578,10 +2578,10 @@
     "date": "2027-04-04",
     "home": "Çorum",
     "away": "Erzurumspor",
-    "home_pct": 52.0628812911,
-    "draw_pct": 26.094447844108,
-    "away_pct": 21.842670864792,
-    "logged_at": "2026-11-12",
+    "home_pct": 51.899801216736,
+    "draw_pct": 26.140369928812,
+    "away_pct": 21.959828854452,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2589,10 +2589,10 @@
     "date": "2027-04-11",
     "home": "Amedspor",
     "away": "Galatasaray",
-    "home_pct": 17.634585069649,
-    "draw_pct": 24.018976243417,
-    "away_pct": 58.346438686933,
-    "logged_at": "2026-11-12",
+    "home_pct": 14.995810411184,
+    "draw_pct": 22.498987822653,
+    "away_pct": 62.505201766163,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2600,10 +2600,10 @@
     "date": "2027-04-11",
     "home": "Başakşehir",
     "away": "Göztepe",
-    "home_pct": 50.092271920162,
-    "draw_pct": 26.577175005695,
-    "away_pct": 23.330553074143,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.248680131039,
+    "draw_pct": 26.541760666687,
+    "away_pct": 23.209559202274,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2611,10 +2611,10 @@
     "date": "2027-04-11",
     "home": "Erzurumspor",
     "away": "Rizespor",
-    "home_pct": 37.515296541606,
-    "draw_pct": 28.099028279156,
-    "away_pct": 34.385675179238,
-    "logged_at": "2026-11-12",
+    "home_pct": 32.40273962521,
+    "draw_pct": 27.938870457244,
+    "away_pct": 39.658389917546,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2622,10 +2622,10 @@
     "date": "2027-04-11",
     "home": "Fenerbahçe",
     "away": "Çorum",
-    "home_pct": 73.550315331684,
-    "draw_pct": 16.794010765246,
-    "away_pct": 9.65567390307,
-    "logged_at": "2026-11-12",
+    "home_pct": 74.311805646301,
+    "draw_pct": 16.374476059581,
+    "away_pct": 9.313718294118,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2633,10 +2633,10 @@
     "date": "2027-04-11",
     "home": "Gençlerbirliği",
     "away": "Beşiktaş",
-    "home_pct": 20.225383301796,
-    "draw_pct": 25.423805320603,
-    "away_pct": 54.350811377602,
-    "logged_at": "2026-11-12",
+    "home_pct": 19.986678285218,
+    "draw_pct": 25.318704585864,
+    "away_pct": 54.694617128918,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2644,10 +2644,10 @@
     "date": "2027-04-11",
     "home": "Kasımpaşa",
     "away": "Gaziantep",
-    "home_pct": 62.76346389511,
-    "draw_pct": 21.619989251317,
-    "away_pct": 15.616546853573,
-    "logged_at": "2026-11-12",
+    "home_pct": 64.504854329987,
+    "draw_pct": 20.890327333433,
+    "away_pct": 14.60481833658,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2655,10 +2655,10 @@
     "date": "2027-04-11",
     "home": "Kocaelispor",
     "away": "Eyüpspor",
-    "home_pct": 63.307535241568,
-    "draw_pct": 22.252640464964,
-    "away_pct": 14.439824293468,
-    "logged_at": "2026-11-12",
+    "home_pct": 64.344885512402,
+    "draw_pct": 21.732219878786,
+    "away_pct": 13.922894608812,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2666,10 +2666,10 @@
     "date": "2027-04-11",
     "home": "Konyaspor",
     "away": "Samsunspor",
-    "home_pct": 44.082549707,
-    "draw_pct": 27.893074562612,
-    "away_pct": 28.024375730388,
-    "logged_at": "2026-11-12",
+    "home_pct": 42.869159972017,
+    "draw_pct": 28.086800984682,
+    "away_pct": 29.044039043301,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2677,10 +2677,10 @@
     "date": "2027-04-11",
     "home": "Trabzonspor",
     "away": "Alanyaspor",
-    "home_pct": 75.394948392308,
-    "draw_pct": 15.704029416844,
-    "away_pct": 8.901022190848,
-    "logged_at": "2026-11-12",
+    "home_pct": 76.135040036384,
+    "draw_pct": 15.286253437333,
+    "away_pct": 8.578706526283,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2688,10 +2688,10 @@
     "date": "2027-04-18",
     "home": "Alanyaspor",
     "away": "Kasımpaşa",
-    "home_pct": 34.777072206937,
-    "draw_pct": 27.092709688369,
-    "away_pct": 38.130218104694,
-    "logged_at": "2026-11-12",
+    "home_pct": 33.601714483631,
+    "draw_pct": 26.979161597886,
+    "away_pct": 39.419123918483,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2699,10 +2699,10 @@
     "date": "2027-04-18",
     "home": "Beşiktaş",
     "away": "Konyaspor",
-    "home_pct": 69.892951116437,
-    "draw_pct": 18.816676947029,
-    "away_pct": 11.290371936534,
-    "logged_at": "2026-11-12",
+    "home_pct": 72.620165446844,
+    "draw_pct": 17.343674886624,
+    "away_pct": 10.036159666532,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2710,10 +2710,10 @@
     "date": "2027-04-18",
     "home": "Eyüpspor",
     "away": "Trabzonspor",
-    "home_pct": 10.953081546757,
-    "draw_pct": 18.055376809405,
-    "away_pct": 70.991541643838,
-    "logged_at": "2026-11-12",
+    "home_pct": 10.85729049225,
+    "draw_pct": 17.944266626324,
+    "away_pct": 71.198442881426,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2721,10 +2721,10 @@
     "date": "2027-04-18",
     "home": "Fenerbahçe",
     "away": "Kocaelispor",
-    "home_pct": 71.856975133462,
-    "draw_pct": 17.944019684969,
-    "away_pct": 10.199005181569,
-    "logged_at": "2026-11-12",
+    "home_pct": 70.21273192672,
+    "draw_pct": 18.837122819489,
+    "away_pct": 10.950145253791,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2732,10 +2732,10 @@
     "date": "2027-04-18",
     "home": "Gaziantep",
     "away": "Gençlerbirliği",
-    "home_pct": 40.869040495771,
-    "draw_pct": 28.031946481396,
-    "away_pct": 31.099013022833,
-    "logged_at": "2026-11-12",
+    "home_pct": 38.940054465711,
+    "draw_pct": 28.112864023489,
+    "away_pct": 32.9470815108,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2743,10 +2743,10 @@
     "date": "2027-04-18",
     "home": "Göztepe",
     "away": "Erzurumspor",
-    "home_pct": 58.754938914172,
-    "draw_pct": 23.991404101379,
-    "away_pct": 17.25365698445,
-    "logged_at": "2026-11-12",
+    "home_pct": 61.78382567395,
+    "draw_pct": 22.814665718822,
+    "away_pct": 15.401508607228,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2754,10 +2754,10 @@
     "date": "2027-04-18",
     "home": "Rizespor",
     "away": "Amedspor",
-    "home_pct": 37.263136608451,
-    "draw_pct": 27.730480437675,
-    "away_pct": 35.006382953874,
-    "logged_at": "2026-11-12",
+    "home_pct": 45.135639165683,
+    "draw_pct": 27.066295002977,
+    "away_pct": 27.79806583134,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2765,10 +2765,10 @@
     "date": "2027-04-18",
     "home": "Samsunspor",
     "away": "Galatasaray",
-    "home_pct": 11.301665954906,
-    "draw_pct": 18.703883214799,
-    "away_pct": 69.994450830295,
-    "logged_at": "2026-11-12",
+    "home_pct": 11.152763592579,
+    "draw_pct": 18.534252627232,
+    "away_pct": 70.312983780189,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2776,10 +2776,10 @@
     "date": "2027-04-18",
     "home": "Çorum",
     "away": "Başakşehir",
-    "home_pct": 32.275262979002,
-    "draw_pct": 28.111299715571,
-    "away_pct": 39.613437305427,
-    "logged_at": "2026-11-12",
+    "home_pct": 29.411907676627,
+    "draw_pct": 27.849624955284,
+    "away_pct": 42.73846736809,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2787,10 +2787,10 @@
     "date": "2027-04-25",
     "home": "Amedspor",
     "away": "Gaziantep",
-    "home_pct": 63.30888429138,
-    "draw_pct": 21.702802310774,
-    "away_pct": 14.988313397846,
-    "logged_at": "2026-11-12",
+    "home_pct": 59.997866931634,
+    "draw_pct": 23.052042122196,
+    "away_pct": 16.95009094617,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2798,10 +2798,10 @@
     "date": "2027-04-25",
     "home": "Başakşehir",
     "away": "Eyüpspor",
-    "home_pct": 74.975743437254,
-    "draw_pct": 16.041661103089,
-    "away_pct": 8.982595459656,
-    "logged_at": "2026-11-12",
+    "home_pct": 76.710582340915,
+    "draw_pct": 15.053394653211,
+    "away_pct": 8.236023005874,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2809,10 +2809,10 @@
     "date": "2027-04-25",
     "home": "Erzurumspor",
     "away": "Fenerbahçe",
-    "home_pct": 12.204199153334,
-    "draw_pct": 19.855267296168,
-    "away_pct": 67.940533550498,
-    "logged_at": "2026-11-12",
+    "home_pct": 11.886011629122,
+    "draw_pct": 19.514293811032,
+    "away_pct": 68.599694559846,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2820,10 +2820,10 @@
     "date": "2027-04-25",
     "home": "Galatasaray",
     "away": "Beşiktaş",
-    "home_pct": 62.065562472242,
-    "draw_pct": 22.535433302753,
-    "away_pct": 15.399004225005,
-    "logged_at": "2026-11-12",
+    "home_pct": 60.890303316432,
+    "draw_pct": 22.986038498005,
+    "away_pct": 16.123658185563,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2831,10 +2831,10 @@
     "date": "2027-04-25",
     "home": "Gençlerbirliği",
     "away": "Samsunspor",
-    "home_pct": 42.438643803449,
-    "draw_pct": 27.992783675235,
-    "away_pct": 29.568572521316,
-    "logged_at": "2026-11-12",
+    "home_pct": 43.645853906815,
+    "draw_pct": 27.790263434196,
+    "away_pct": 28.563882658989,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2842,10 +2842,10 @@
     "date": "2027-04-25",
     "home": "Kasımpaşa",
     "away": "Rizespor",
-    "home_pct": 52.042971258495,
-    "draw_pct": 25.118977047821,
-    "away_pct": 22.838051693685,
-    "logged_at": "2026-11-12",
+    "home_pct": 48.621768340509,
+    "draw_pct": 25.92935311536,
+    "away_pct": 25.448878544131,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2853,10 +2853,10 @@
     "date": "2027-04-25",
     "home": "Kocaelispor",
     "away": "Çorum",
-    "home_pct": 41.53465125836,
-    "draw_pct": 29.372430288879,
-    "away_pct": 29.092918452761,
-    "logged_at": "2026-11-12",
+    "home_pct": 44.064542071216,
+    "draw_pct": 28.95218822047,
+    "away_pct": 26.983269708314,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2864,10 +2864,10 @@
     "date": "2027-04-25",
     "home": "Konyaspor",
     "away": "Alanyaspor",
-    "home_pct": 44.435645108238,
-    "draw_pct": 27.617958281419,
-    "away_pct": 27.946396610343,
-    "logged_at": "2026-11-12",
+    "home_pct": 43.754558720603,
+    "draw_pct": 27.722485959105,
+    "away_pct": 28.522955320292,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2875,10 +2875,10 @@
     "date": "2027-04-25",
     "home": "Trabzonspor",
     "away": "Göztepe",
-    "home_pct": 62.370163219556,
-    "draw_pct": 22.35205459705,
-    "away_pct": 15.277782183393,
-    "logged_at": "2026-11-12",
+    "home_pct": 61.007820839454,
+    "draw_pct": 22.886256409663,
+    "away_pct": 16.105922750883,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2886,10 +2886,10 @@
     "date": "2027-05-02",
     "home": "Alanyaspor",
     "away": "Amedspor",
-    "home_pct": 33.366598733378,
-    "draw_pct": 27.481444250902,
-    "away_pct": 39.15195701572,
-    "logged_at": "2026-11-12",
+    "home_pct": 36.481330459058,
+    "draw_pct": 27.711750573372,
+    "away_pct": 35.80691896757,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2897,10 +2897,10 @@
     "date": "2027-05-02",
     "home": "Eyüpspor",
     "away": "Gençlerbirliği",
-    "home_pct": 34.484554488993,
-    "draw_pct": 28.399744044326,
-    "away_pct": 37.115701466681,
-    "logged_at": "2026-11-12",
+    "home_pct": 33.467561043535,
+    "draw_pct": 28.299824321565,
+    "away_pct": 38.2326146349,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2908,10 +2908,10 @@
     "date": "2027-05-02",
     "home": "Fenerbahçe",
     "away": "Başakşehir",
-    "home_pct": 62.062607356701,
-    "draw_pct": 22.455516536706,
-    "away_pct": 15.481876106592,
-    "logged_at": "2026-11-12",
+    "home_pct": 59.677486437846,
+    "draw_pct": 23.357429172555,
+    "away_pct": 16.965084389599,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2919,10 +2919,10 @@
     "date": "2027-05-02",
     "home": "Gaziantep",
     "away": "Konyaspor",
-    "home_pct": 38.325656212431,
-    "draw_pct": 28.263792126584,
-    "away_pct": 33.410551660985,
-    "logged_at": "2026-11-12",
+    "home_pct": 38.646165137986,
+    "draw_pct": 28.250817241665,
+    "away_pct": 33.103017620349,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2930,10 +2930,10 @@
     "date": "2027-05-02",
     "home": "Göztepe",
     "away": "Kasımpaşa",
-    "home_pct": 46.081603989332,
-    "draw_pct": 26.708799499584,
-    "away_pct": 27.209596511084,
-    "logged_at": "2026-11-12",
+    "home_pct": 46.858925091759,
+    "draw_pct": 26.572112843775,
+    "away_pct": 26.568962064467,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2941,10 +2941,10 @@
     "date": "2027-05-02",
     "home": "Kocaelispor",
     "away": "Erzurumspor",
-    "home_pct": 50.754292568014,
-    "draw_pct": 27.651256319317,
-    "away_pct": 21.594451112669,
-    "logged_at": "2026-11-12",
+    "home_pct": 53.243687694465,
+    "draw_pct": 26.87030006289,
+    "away_pct": 19.886012242645,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2952,10 +2952,10 @@
     "date": "2027-05-02",
     "home": "Rizespor",
     "away": "Galatasaray",
-    "home_pct": 13.765219720223,
-    "draw_pct": 21.223306051335,
-    "away_pct": 65.011474228442,
-    "logged_at": "2026-11-12",
+    "home_pct": 16.017527582693,
+    "draw_pct": 22.801681907474,
+    "away_pct": 61.180790509833,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2963,10 +2963,10 @@
     "date": "2027-05-02",
     "home": "Samsunspor",
     "away": "Beşiktaş",
-    "home_pct": 21.309339176404,
-    "draw_pct": 25.355903351272,
-    "away_pct": 53.334757472324,
-    "logged_at": "2026-11-12",
+    "home_pct": 20.220318542037,
+    "draw_pct": 24.851000864753,
+    "away_pct": 54.92868059321,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2974,10 +2974,10 @@
     "date": "2027-05-02",
     "home": "Çorum",
     "away": "Trabzonspor",
-    "home_pct": 22.716302747374,
-    "draw_pct": 25.742924133872,
-    "away_pct": 51.540773118755,
-    "logged_at": "2026-11-12",
+    "home_pct": 21.453632677772,
+    "draw_pct": 25.25473481813,
+    "away_pct": 53.291632504098,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2985,10 +2985,10 @@
     "date": "2027-05-09",
     "home": "Amedspor",
     "away": "Çorum",
-    "home_pct": 48.411218477276,
-    "draw_pct": 26.665512877604,
-    "away_pct": 24.92326864512,
-    "logged_at": "2026-11-12",
+    "home_pct": 45.859605318618,
+    "draw_pct": 27.201096804769,
+    "away_pct": 26.939297876612,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -2996,10 +2996,10 @@
     "date": "2027-05-09",
     "home": "Başakşehir",
     "away": "Rizespor",
-    "home_pct": 59.722204046388,
-    "draw_pct": 23.570834678637,
-    "away_pct": 16.706961274974,
-    "logged_at": "2026-11-12",
+    "home_pct": 57.261956607377,
+    "draw_pct": 24.404829577363,
+    "away_pct": 18.33321381526,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3007,10 +3007,10 @@
     "date": "2027-05-09",
     "home": "Beşiktaş",
     "away": "Gaziantep",
-    "home_pct": 76.652032931984,
-    "draw_pct": 15.064547901176,
-    "away_pct": 8.28341916684,
-    "logged_at": "2026-11-12",
+    "home_pct": 78.86908359562,
+    "draw_pct": 13.782769501153,
+    "away_pct": 7.348146903227,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3018,10 +3018,10 @@
     "date": "2027-05-09",
     "home": "Galatasaray",
     "away": "Eyüpspor",
-    "home_pct": 93.636405970476,
-    "draw_pct": 4.536671174951,
-    "away_pct": 1.826922854574,
-    "logged_at": "2026-11-12",
+    "home_pct": 93.769572015514,
+    "draw_pct": 4.445947306095,
+    "away_pct": 1.78448067839,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3029,10 +3029,10 @@
     "date": "2027-05-09",
     "home": "Gençlerbirliği",
     "away": "Kocaelispor",
-    "home_pct": 34.362567412367,
-    "draw_pct": 30.015739571699,
-    "away_pct": 35.621693015935,
-    "logged_at": "2026-11-12",
+    "home_pct": 34.581617673852,
+    "draw_pct": 30.022029047949,
+    "away_pct": 35.396353278199,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3040,10 +3040,10 @@
     "date": "2027-05-09",
     "home": "Kasımpaşa",
     "away": "Erzurumspor",
-    "home_pct": 57.279126415077,
-    "draw_pct": 24.02885211202,
-    "away_pct": 18.692021472902,
-    "logged_at": "2026-11-12",
+    "home_pct": 59.469642038638,
+    "draw_pct": 23.243079838433,
+    "away_pct": 17.287278122928,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3051,10 +3051,10 @@
     "date": "2027-05-09",
     "home": "Konyaspor",
     "away": "Göztepe",
-    "home_pct": 31.869746120585,
-    "draw_pct": 28.124529677294,
-    "away_pct": 40.005724202121,
-    "logged_at": "2026-11-12",
+    "home_pct": 29.4140056013,
+    "draw_pct": 27.732860041001,
+    "away_pct": 42.853134357699,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3062,10 +3062,10 @@
     "date": "2027-05-09",
     "home": "Samsunspor",
     "away": "Alanyaspor",
-    "home_pct": 43.981541948711,
-    "draw_pct": 27.579480543496,
-    "away_pct": 28.438977507793,
-    "logged_at": "2026-11-12",
+    "home_pct": 44.483369260808,
+    "draw_pct": 27.50881792356,
+    "away_pct": 28.007812815632,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3073,10 +3073,10 @@
     "date": "2027-05-09",
     "home": "Trabzonspor",
     "away": "Fenerbahçe",
-    "home_pct": 37.724678003559,
-    "draw_pct": 27.107639867831,
-    "away_pct": 35.16768212861,
-    "logged_at": "2026-11-12",
+    "home_pct": 38.563354738906,
+    "draw_pct": 27.050811237376,
+    "away_pct": 34.385834023718,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3084,10 +3084,10 @@
     "date": "2027-05-16",
     "home": "Alanyaspor",
     "away": "Galatasaray",
-    "home_pct": 11.733063144678,
-    "draw_pct": 19.119356464478,
-    "away_pct": 69.147580390843,
-    "logged_at": "2026-11-12",
+    "home_pct": 11.345066676567,
+    "draw_pct": 18.687986375659,
+    "away_pct": 69.966946947775,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3095,10 +3095,10 @@
     "date": "2027-05-16",
     "home": "Erzurumspor",
     "away": "Başakşehir",
-    "home_pct": 24.280403722486,
-    "draw_pct": 27.184940437621,
-    "away_pct": 48.534655839892,
-    "logged_at": "2026-11-12",
+    "home_pct": 21.902265716623,
+    "draw_pct": 26.431475692904,
+    "away_pct": 51.666258590472,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3106,10 +3106,10 @@
     "date": "2027-05-16",
     "home": "Eyüpspor",
     "away": "Konyaspor",
-    "home_pct": 32.177646218613,
-    "draw_pct": 28.462484007633,
-    "away_pct": 39.359869773754,
-    "logged_at": "2026-11-12",
+    "home_pct": 33.311027072401,
+    "draw_pct": 28.574263874191,
+    "away_pct": 38.114709053408,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3117,10 +3117,10 @@
     "date": "2027-05-16",
     "home": "Fenerbahçe",
     "away": "Kasımpaşa",
-    "home_pct": 70.177932609193,
-    "draw_pct": 18.542018132887,
-    "away_pct": 11.280049257919,
-    "logged_at": "2026-11-12",
+    "home_pct": 68.875122690668,
+    "draw_pct": 19.215534590018,
+    "away_pct": 11.909342719314,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3128,10 +3128,10 @@
     "date": "2027-05-16",
     "home": "Gaziantep",
     "away": "Samsunspor",
-    "home_pct": 38.076069748784,
-    "draw_pct": 28.125510876805,
-    "away_pct": 33.798419374411,
-    "logged_at": "2026-11-12",
+    "home_pct": 37.260434841912,
+    "draw_pct": 28.15986396831,
+    "away_pct": 34.579701189778,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3139,10 +3139,10 @@
     "date": "2027-05-16",
     "home": "Göztepe",
     "away": "Amedspor",
-    "home_pct": 44.685773517741,
-    "draw_pct": 27.391308039788,
-    "away_pct": 27.922918442471,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.26929371227,
+    "draw_pct": 26.276648973598,
+    "away_pct": 23.454057314132,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3150,10 +3150,10 @@
     "date": "2027-05-16",
     "home": "Kocaelispor",
     "away": "Trabzonspor",
-    "home_pct": 21.920523221117,
-    "draw_pct": 27.455163952316,
-    "away_pct": 50.624312826567,
-    "logged_at": "2026-11-12",
+    "home_pct": 22.455938620183,
+    "draw_pct": 27.652276000377,
+    "away_pct": 49.89178537944,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3161,10 +3161,10 @@
     "date": "2027-05-16",
     "home": "Rizespor",
     "away": "Beşiktaş",
-    "home_pct": 25.264295816979,
-    "draw_pct": 26.358296816803,
-    "away_pct": 48.377407366218,
-    "logged_at": "2026-11-12",
+    "home_pct": 27.486959798518,
+    "draw_pct": 26.851247399683,
+    "away_pct": 45.661792801799,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3172,10 +3172,10 @@
     "date": "2027-05-16",
     "home": "Çorum",
     "away": "Gençlerbirliği",
-    "home_pct": 53.145257916643,
-    "draw_pct": 25.890137192164,
-    "away_pct": 20.964604891193,
-    "logged_at": "2026-11-12",
+    "home_pct": 50.429724678131,
+    "draw_pct": 26.636351106793,
+    "away_pct": 22.933924215076,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3183,10 +3183,10 @@
     "date": "2027-05-23",
     "home": "Amedspor",
     "away": "Fenerbahçe",
-    "home_pct": 20.737430887222,
-    "draw_pct": 25.044294183432,
-    "away_pct": 54.218274929346,
-    "logged_at": "2026-11-12",
+    "home_pct": 18.442300008516,
+    "draw_pct": 24.116536204506,
+    "away_pct": 57.441163786978,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3194,10 +3194,10 @@
     "date": "2027-05-23",
     "home": "Başakşehir",
     "away": "Alanyaspor",
-    "home_pct": 63.437589786742,
-    "draw_pct": 22.051137189101,
-    "away_pct": 14.511273024157,
-    "logged_at": "2026-11-12",
+    "home_pct": 65.747711201773,
+    "draw_pct": 20.908769158423,
+    "away_pct": 13.343519639804,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3205,10 +3205,10 @@
     "date": "2027-05-23",
     "home": "Beşiktaş",
     "away": "Göztepe",
-    "home_pct": 57.081719467003,
-    "draw_pct": 24.37218052013,
-    "away_pct": 18.546100012867,
-    "logged_at": "2026-11-12",
+    "home_pct": 56.97180693184,
+    "draw_pct": 24.407695636633,
+    "away_pct": 18.620497431527,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3216,10 +3216,10 @@
     "date": "2027-05-23",
     "home": "Galatasaray",
     "away": "Gaziantep",
-    "home_pct": 90.825918211012,
-    "draw_pct": 6.423287825269,
-    "away_pct": 2.750793963719,
-    "logged_at": "2026-11-12",
+    "home_pct": 91.558363236579,
+    "draw_pct": 5.937355437947,
+    "away_pct": 2.504281325474,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3227,10 +3227,10 @@
     "date": "2027-05-23",
     "home": "Gençlerbirliği",
     "away": "Rizespor",
-    "home_pct": 38.929008504642,
-    "draw_pct": 28.060735263387,
-    "away_pct": 33.010256231971,
-    "logged_at": "2026-11-12",
+    "home_pct": 36.013214931515,
+    "draw_pct": 28.110785226678,
+    "away_pct": 35.875999841807,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3238,10 +3238,10 @@
     "date": "2027-05-23",
     "home": "Kasımpaşa",
     "away": "Kocaelispor",
-    "home_pct": 47.275797524633,
-    "draw_pct": 27.998306583509,
-    "away_pct": 24.725895891859,
-    "logged_at": "2026-11-12",
+    "home_pct": 47.150753398786,
+    "draw_pct": 28.025839641644,
+    "away_pct": 24.82340695957,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3249,10 +3249,10 @@
     "date": "2027-05-23",
     "home": "Konyaspor",
     "away": "Çorum",
-    "home_pct": 37.105429116437,
-    "draw_pct": 28.293492236464,
-    "away_pct": 34.6010786471,
-    "logged_at": "2026-11-12",
+    "home_pct": 37.356691406161,
+    "draw_pct": 28.293285548154,
+    "away_pct": 34.350023045685,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3260,10 +3260,10 @@
     "date": "2027-05-23",
     "home": "Samsunspor",
     "away": "Eyüpspor",
-    "home_pct": 55.36944731948,
-    "draw_pct": 25.242547344917,
-    "away_pct": 19.388005335603,
-    "logged_at": "2026-11-12",
+    "home_pct": 55.308786755648,
+    "draw_pct": 25.262621485169,
+    "away_pct": 19.428591759183,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   },
   {
@@ -3271,10 +3271,10 @@
     "date": "2027-05-23",
     "home": "Trabzonspor",
     "away": "Erzurumspor",
-    "home_pct": 76.550396759869,
-    "draw_pct": 15.141143370857,
-    "away_pct": 8.308459869274,
-    "logged_at": "2026-11-12",
+    "home_pct": 78.03710620675,
+    "draw_pct": 14.284282839619,
+    "away_pct": 7.678610953631,
+    "logged_at": "2026-11-26",
     "model_version": "2026-10b"
   }
 ]
