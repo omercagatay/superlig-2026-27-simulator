@@ -1056,8 +1056,8 @@
   "round": 14,
   "home": "Amedspor",
   "away": "Alanyaspor",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 1,
+  "away_score": 1,
   "date": "2026-12-05",
   "kickoff": "16:00"
  },
@@ -1065,8 +1065,8 @@
   "round": 14,
   "home": "Başakşehir",
   "away": "Fenerbahçe",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 2,
+  "away_score": 2,
   "date": "2026-12-05",
   "kickoff": "19:00"
  },
@@ -1074,8 +1074,8 @@
   "round": 14,
   "home": "Beşiktaş",
   "away": "Samsunspor",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 6,
+  "away_score": 2,
   "date": "2026-12-06",
   "kickoff": "16:00"
  },
@@ -1083,8 +1083,8 @@
   "round": 14,
   "home": "Erzurumspor",
   "away": "Kocaelispor",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 2,
+  "away_score": 2,
   "date": "2026-12-06",
   "kickoff": "13:30"
  },
@@ -1092,8 +1092,8 @@
   "round": 14,
   "home": "Galatasaray",
   "away": "Rizespor",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 3,
+  "away_score": 2,
   "date": "2026-12-04",
   "kickoff": "20:00"
  },
@@ -1101,8 +1101,8 @@
   "round": 14,
   "home": "Gençlerbirliği",
   "away": "Eyüpspor",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 0,
+  "away_score": 0,
   "date": "2026-12-06",
   "kickoff": "16:00"
  },
@@ -1110,8 +1110,8 @@
   "round": 14,
   "home": "Kasımpaşa",
   "away": "Göztepe",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 1,
+  "away_score": 1,
   "date": "2026-12-07",
   "kickoff": "20:00"
  },
@@ -1119,8 +1119,8 @@
   "round": 14,
   "home": "Konyaspor",
   "away": "Gaziantep",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 2,
+  "away_score": 0,
   "date": "2026-12-05",
   "kickoff": "13:30"
  },
@@ -1128,8 +1128,8 @@
   "round": 14,
   "home": "Trabzonspor",
   "away": "Çorum",
-  "home_score": null,
-  "away_score": null,
+  "home_score": 3,
+  "away_score": 0,
   "date": "2026-12-06",
   "kickoff": "19:00"
  },
@@ -1302,7 +1302,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-17",
-  "kickoff": null
+  "kickoff": "16:00"
  },
  {
   "round": 17,
@@ -1311,7 +1311,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-17",
-  "kickoff": null
+  "kickoff": "16:00"
  },
  {
   "round": 17,
@@ -1319,8 +1319,8 @@
   "away": "Samsunspor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-17",
-  "kickoff": null
+  "date": "2027-01-18",
+  "kickoff": "20:00"
  },
  {
   "round": 17,
@@ -1328,8 +1328,8 @@
   "away": "Amedspor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-17",
-  "kickoff": null
+  "date": "2027-01-16",
+  "kickoff": "19:00"
  },
  {
   "round": 17,
@@ -1337,8 +1337,8 @@
   "away": "Galatasaray",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-17",
-  "kickoff": null
+  "date": "2027-01-15",
+  "kickoff": "20:00"
  },
  {
   "round": 17,
@@ -1347,7 +1347,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-17",
-  "kickoff": null
+  "kickoff": "19:00"
  },
  {
   "round": 17,
@@ -1356,7 +1356,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-17",
-  "kickoff": null
+  "kickoff": "13:30"
  },
  {
   "round": 17,
@@ -1364,8 +1364,8 @@
   "away": "Gençlerbirliği",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-17",
-  "kickoff": null
+  "date": "2027-01-16",
+  "kickoff": "13:30"
  },
  {
   "round": 17,
@@ -1373,8 +1373,8 @@
   "away": "Konyaspor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-17",
-  "kickoff": null
+  "date": "2027-01-16",
+  "kickoff": "16:00"
  },
  {
   "round": 18,
@@ -1383,7 +1383,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-24",
-  "kickoff": null
+  "kickoff": "16:00"
  },
  {
   "round": 18,
@@ -1392,7 +1392,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-24",
-  "kickoff": null
+  "kickoff": "13:30"
  },
  {
   "round": 18,
@@ -1401,7 +1401,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-24",
-  "kickoff": null
+  "kickoff": "19:00"
  },
  {
   "round": 18,
@@ -1409,8 +1409,8 @@
   "away": "Gençlerbirliği",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-24",
-  "kickoff": null
+  "date": "2027-01-23",
+  "kickoff": "19:00"
  },
  {
   "round": 18,
@@ -1418,8 +1418,8 @@
   "away": "Samsunspor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-24",
-  "kickoff": null
+  "date": "2027-01-25",
+  "kickoff": "20:00"
  },
  {
   "round": 18,
@@ -1427,8 +1427,8 @@
   "away": "Başakşehir",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-24",
-  "kickoff": null
+  "date": "2027-01-23",
+  "kickoff": "13:30"
  },
  {
   "round": 18,
@@ -1437,7 +1437,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-24",
-  "kickoff": null
+  "kickoff": "16:00"
  },
  {
   "round": 18,
@@ -1445,8 +1445,8 @@
   "away": "Kasımpaşa",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-24",
-  "kickoff": null
+  "date": "2027-01-22",
+  "kickoff": "20:00"
  },
  {
   "round": 18,
@@ -1454,8 +1454,8 @@
   "away": "Galatasaray",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-24",
-  "kickoff": null
+  "date": "2027-01-23",
+  "kickoff": "16:00"
  },
  {
   "round": 19,
@@ -1463,8 +1463,8 @@
   "away": "Kocaelispor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-31",
-  "kickoff": null
+  "date": "2027-01-29",
+  "kickoff": "20:00"
  },
  {
   "round": 19,
@@ -1472,8 +1472,8 @@
   "away": "Trabzonspor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-31",
-  "kickoff": null
+  "date": "2027-01-30",
+  "kickoff": "19:00"
  },
  {
   "round": 19,
@@ -1481,8 +1481,8 @@
   "away": "Alanyaspor",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-31",
-  "kickoff": null
+  "date": "2027-02-01",
+  "kickoff": "20:00"
  },
  {
   "round": 19,
@@ -1491,7 +1491,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-31",
-  "kickoff": null
+  "kickoff": "19:00"
  },
  {
   "round": 19,
@@ -1500,7 +1500,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-31",
-  "kickoff": null
+  "kickoff": "13:30"
  },
  {
   "round": 19,
@@ -1508,8 +1508,8 @@
   "away": "Göztepe",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-31",
-  "kickoff": null
+  "date": "2027-01-30",
+  "kickoff": "16:00"
  },
  {
   "round": 19,
@@ -1517,8 +1517,8 @@
   "away": "Çorum",
   "home_score": null,
   "away_score": null,
-  "date": "2027-01-31",
-  "kickoff": null
+  "date": "2027-01-30",
+  "kickoff": "13:30"
  },
  {
   "round": 19,
@@ -1527,7 +1527,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-31",
-  "kickoff": null
+  "kickoff": "16:00"
  },
  {
   "round": 19,
@@ -1536,7 +1536,7 @@
   "home_score": null,
   "away_score": null,
   "date": "2027-01-31",
-  "kickoff": null
+  "kickoff": "16:00"
  },
  {
   "round": 20,
