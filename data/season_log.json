@@ -2589,5 +2589,177 @@
         "mean_position": 16.742
       }
     ]
+  },
+  {
+    "played": 135,
+    "latest_result": "2026-12-14",
+    "logged_at": "2026-12-17",
+    "model_version": "2026-10b",
+    "n_sims": 50000,
+    "seed": 12345,
+    "clubs": [
+      {
+        "team": "Galatasaray",
+        "title_pct": 85.142,
+        "top_two_pct": 96.702,
+        "top_four_pct": 99.946,
+        "relegation_pct": 0.0,
+        "exp_points": 81.516,
+        "mean_position": 1.189
+      },
+      {
+        "team": "Fenerbahçe",
+        "title_pct": 2.78,
+        "top_two_pct": 27.082,
+        "top_four_pct": 87.968,
+        "relegation_pct": 0.0,
+        "exp_points": 68.162,
+        "mean_position": 3.288
+      },
+      {
+        "team": "Beşiktaş",
+        "title_pct": 2.784,
+        "top_two_pct": 23.276,
+        "top_four_pct": 85.05,
+        "relegation_pct": 0.0,
+        "exp_points": 67.613,
+        "mean_position": 3.446
+      },
+      {
+        "team": "Amedspor",
+        "title_pct": 0.032,
+        "top_two_pct": 0.67,
+        "top_four_pct": 10.66,
+        "relegation_pct": 0.0,
+        "exp_points": 55.761,
+        "mean_position": 6.604
+      },
+      {
+        "team": "Trabzonspor",
+        "title_pct": 9.236,
+        "top_two_pct": 51.378,
+        "top_four_pct": 94.736,
+        "relegation_pct": 0.0,
+        "exp_points": 71.328,
+        "mean_position": 2.681
+      },
+      {
+        "team": "Başakşehir",
+        "title_pct": 0.016,
+        "top_two_pct": 0.398,
+        "top_four_pct": 8.934,
+        "relegation_pct": 0.002,
+        "exp_points": 55.455,
+        "mean_position": 6.702
+      },
+      {
+        "team": "Göztepe",
+        "title_pct": 0.0,
+        "top_two_pct": 0.06,
+        "top_four_pct": 1.98,
+        "relegation_pct": 0.044,
+        "exp_points": 49.865,
+        "mean_position": 8.45
+      },
+      {
+        "team": "Samsunspor",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 8.406,
+        "exp_points": 37.19,
+        "mean_position": 12.611
+      },
+      {
+        "team": "Erzurumspor",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 27.534,
+        "exp_points": 32.46,
+        "mean_position": 14.19
+      },
+      {
+        "team": "Gençlerbirliği",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 24.64,
+        "exp_points": 33.032,
+        "mean_position": 14.01
+      },
+      {
+        "team": "Rizespor",
+        "title_pct": 0.0,
+        "top_two_pct": 0.046,
+        "top_four_pct": 1.926,
+        "relegation_pct": 0.03,
+        "exp_points": 50.427,
+        "mean_position": 8.284
+      },
+      {
+        "team": "Alanyaspor",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 35.518,
+        "exp_points": 31.503,
+        "mean_position": 14.547
+      },
+      {
+        "team": "Çorum",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.004,
+        "relegation_pct": 8.75,
+        "exp_points": 36.957,
+        "mean_position": 12.676
+      },
+      {
+        "team": "Kocaelispor",
+        "title_pct": 0.008,
+        "top_two_pct": 0.176,
+        "top_four_pct": 4.052,
+        "relegation_pct": 0.0,
+        "exp_points": 52.594,
+        "mean_position": 7.645
+      },
+      {
+        "team": "Eyüpspor",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 96.56,
+        "exp_points": 19.031,
+        "mean_position": 17.549
+      },
+      {
+        "team": "Konyaspor",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 10.262,
+        "exp_points": 36.236,
+        "mean_position": 12.911
+      },
+      {
+        "team": "Kasımpaşa",
+        "title_pct": 0.002,
+        "top_two_pct": 0.212,
+        "top_four_pct": 4.744,
+        "relegation_pct": 0.002,
+        "exp_points": 53.2,
+        "mean_position": 7.439
+      },
+      {
+        "team": "Gaziantep",
+        "title_pct": 0.0,
+        "top_two_pct": 0.0,
+        "top_four_pct": 0.0,
+        "relegation_pct": 88.252,
+        "exp_points": 23.279,
+        "mean_position": 16.78
+      }
+    ]
   }
 ]
